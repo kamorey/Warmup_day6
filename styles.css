@@ -1,0 +1,11 @@
+html{background-color: #5d6857;color;}
+html{font-family: googlefonts;}
+h1{color: #ffd4f6;text-align: center; font-family: Arial, Helvetica, sans-serif;}
+body{color: hsl(313, 100%, 92%);#ffd4f6}
+body{font-family: "raleway", sans-serif;}
+.hot{color: rgb(253, 139, 255); font-weight: bold;
+    font-family: "Roboto", sans-serif;}
+
+.site-id{color: #ffd4ff;}
+.site-id{font-size: 120px;font-weight: bolder;line-height: 70%;}
+.call-out{font-family: fantasy;background-color: rgb(0, 0, 0); text-align: right;}
